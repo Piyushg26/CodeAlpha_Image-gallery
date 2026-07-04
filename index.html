@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Image Gallery</h1>
+
+        <!-- Filter Buttons -->
+        <div class="buttons">
+            <button class="active" data-filter="all">All</button>
+            <button data-filter="nature">Nature</button>
+            <button data-filter="city">City</button>
+            <button data-filter="animals">Animals</button>
+        </div>
+
+        <!-- Gallery -->
+        <div class="gallery">
+
+            <div class="image nature">
+                <img src="nature.jpg.jpg" alt="Nature">
+            </div>
+
+            <div class="image city">
+                <img src="city.jpg.jpg" alt="City">
+            </div>
+
+            <div class="image animals">
+                <img src="animal1.jpg.jpg" alt="Animal">
+            </div>
+
+            <div class="image nature">
+                <img src="nature2.jpg.jpg" alt="Nature">
+            </div>
+
+            <div class="image city">
+                <img src="city2.jpg.jpg" alt="City">
+            </div>
+
+            <div class="image animals">
+                <img src="animal2.jpg.jpg" alt="Animal">
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox">
+
+        <span class="close">&times;</span>
+
+        <i class="fa-solid fa-chevron-left prev"></i>
+
+        <img src="" alt="Preview" class="lightbox-img">
+
+        <i class="fa-solid fa-chevron-right next"></i>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
